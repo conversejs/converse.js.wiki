@@ -14,4 +14,4 @@
 
 # Longer term
 
-* Replace Backbone/Skeletor Models and Collections with Redux
+* [Replace Models and Collections with Redux](https://github.com/conversejs/converse.js/wiki/Replace-Models-and-Collections-with-Redux)
