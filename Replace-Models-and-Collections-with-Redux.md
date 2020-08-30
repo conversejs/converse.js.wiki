@@ -1,5 +1,5 @@
 Currently the Converse state is represented by Backbone/Skeletor Models and Collections, which are implemented in an object oriented way.
-What this means is that methods for updating the state, as well as methods that implement parts of the XMPP protocol relevant to a part of the state, reside on the Model and Collection objects themselves.
+What this means is that methods for updating the state, as well as methods that implement parts of the XMPP protocol relevant to a part of the state (so-called "business logic"), reside on the Model and Collection classes themselves.
 
 For brevity I'll continue writing only "Models", even though "Collections" are also included.
 
