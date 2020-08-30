@@ -5,7 +5,7 @@ For brevity I'll continue writing only "Models", even though "Collections" are a
 
 As is common in object oriented code-bases, we therefore have a mixture of state and business logic grouped together in our objects.
 
-To move to a more functional approach, where we use Redux as a global store, we need to first separate the business logic from the Models, so that they are simply "dumb" state containers, with no controller logic.
+To move to a more functional approach, where we use Redux as a global store, we need to separate the business logic from the Models, so that they are simply "dumb" state containers, with no controller logic. This will then later enable us to keep all our existing business logic, while replacing all the models with a Redux store.
 
 Here's a proposal on how we can do this:
 
