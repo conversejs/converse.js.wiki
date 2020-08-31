@@ -5,7 +5,7 @@
 * Change the directory/file structure of Converse
     * Create a plugins folder with subfolders for each plugins, which group relevant files together
     * Add README, index.js, test.js, config.js, components, templates etc. to each plugin folder
-* Use JSDoc to document configuration settings for `converse.initialize`
+* [Use JSDoc to document configuration settings for `converse.initialize`](https://github.com/conversejs/converse.js/wiki/Use-JSDoc-to-document-configuration-settings-for-converse.initialize)
 
 # Medium term
 
