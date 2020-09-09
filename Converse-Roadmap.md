@@ -11,7 +11,8 @@
 
 * Get rid of lodash templates, in favour of [lit-html](https://lit-html.polymer-project.org/)
 * Never use the `_` lodash object, instead import individual methods, so that we can tree-shake
-* Replace Backbone/Skeletor Views with LitElement components
+* Decouple Skeletor Views from Models
+* Replace Skeletor Views with LitElement components
 
 # Longer term
 
