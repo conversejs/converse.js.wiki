@@ -11,7 +11,7 @@
 
 * Get rid of lodash templates, in favour of [lit-html](https://lit-html.polymer-project.org/)
 * Never use the `_` lodash object, instead import individual methods, so that we can tree-shake
-* Decouple Skeletor Views from Models
+* [Decouple Skeletor Views from Models](https://github.com/conversejs/converse.js/wiki/Decouple-Skeletor-Views-from-Models)
 * Replace Skeletor Views with LitElement components
 
 # Longer term
